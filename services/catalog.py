@@ -30,7 +30,9 @@ class Show:
         if re.search(r"잠실(?:본|[2-9])?동|올림픽로\s+(?:240|300)\b", self.address):
             return "잠실"
         district = re.search(r"(?:서울특별시|서울시|서울)\s*([가-힣]+구)", self.address)
-        return district[1][:-1] if district else ""
+        if not district:
+            return ""
+        return "중구" if district[1] == "중구" else district[1][:-1]
 
     @property
     def dates(self):
