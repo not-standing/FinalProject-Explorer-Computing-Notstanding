@@ -95,6 +95,8 @@ def chrome(headless=None, diagnostics=False, *, window_size="1440,1000",
         options.add_argument("--no-sandbox")
         options.add_argument("--disable-dev-shm-usage")
         options.add_argument("--disable-gpu")
+        options.add_argument("--disable-extensions")
+        options.add_argument("--disable-background-networking")
     options.add_argument(f"--window-size={window_size}")
     if incognito:
         options.add_argument("--incognito")
