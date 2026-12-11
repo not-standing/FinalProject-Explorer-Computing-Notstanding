@@ -2,7 +2,7 @@ from html import escape
 
 import streamlit as st
 
-from services.catalog import price_details, price_range, status
+from services.catalog import price_range, status
 
 
 def open_venue(venue):
@@ -14,13 +14,43 @@ def field(label, value=""):
     st.html(f"<strong>{label}:</strong> {escape(value or '미확인')}", width="content")
 
 
+def format_price_items(items):
+    base_prices = {}
+    ordered_bases = []
+    extras_by_base = {}
+    standalone = []
+
+    for label, amount in items or []:
+        if "|" in label:
+            base, note = label.split("|", 1)
+            if base in base_prices:
+                extras_by_base.setdefault(base, []).append(f"{note} {amount:,}원")
+            else:
+                standalone.append(f"{base} {amount:,}원({note})")
+        else:
+            if label not in base_prices:
+                base_prices[label] = amount
+                ordered_bases.append(label)
+            else:
+                standalone.append(f"{label} {amount:,}원")
+
+    parts = []
+    for base in ordered_bases:
+        text = f"{base} {base_prices[base]:,}원"
+        if base in extras_by_base:
+            text += f"({', '.join(extras_by_base[base])})"
+        parts.append(text)
+    parts.extend(standalone)
+    return ", ".join(parts)
+
+
 def format_offer_prices(show):
     if len(show.prices_by_offer) > 1:
         return "\n".join(
-            f"[{offer}] " + ", ".join(f"{seat} {amount:,}원" for seat, amount in items)
+            f"[{offer}] {format_price_items(items)}"
             for offer, items in show.prices_by_offer.items()
         )
-    return price_details(show)
+    return format_price_items(show.prices)
 
 
 def show_card(show, today, index):
