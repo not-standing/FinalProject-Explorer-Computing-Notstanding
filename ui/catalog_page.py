@@ -128,14 +128,13 @@ def musical_list():
     st.title("뮤지컬 목록")
     st.write("**대표 뮤지컬 예매처인 NOL과 예스24티켓의 공연을 한곳에서 볼 수 있습니다.**"
              "\n- 아래 목록은 2026.12.11. 기준입니다."
-             "\n- 최신 정보를 원하신다면 아래 **공연 목록 불러오기**를 눌러 주세요.")
+             "\n- 최신 정보를 원하신다면 아래 **다시 수집**를 눌러 주세요. 선택한 예매처에 새로 접속해 최신 정보를 가져옵니다.")
     st.caption(
         "- NOL과 예스24티켓에서 공연 정보를 직접 불러옵니다. "
         "\n- 실행 환경에 따라 목록 수집 중 브라우저 창이 열릴 수 있으며, 상세 정보는 백그라운드에서 수집합니다. "
         "\n- 수집 도중 다른 메뉴로 이동하면 작업이 자동으로 취소됩니다."
         "\n- 오픈 예정인 공연은 가격 정보가 제대로 표시되지 않을 수 있습니다. 예매 상세 페이지에서 확인해주세요."
     )
-    st.caption("다시 수집을 누르면 선택한 예매처에 새로 접속해 최신 정보를 가져옵니다.")
     job = st.session_state.get("catalog_job")
     nol_restricted = st.session_state.get("nol_restricted", False)
     yes24_restricted = st.session_state.get("yes24_restricted", False)
