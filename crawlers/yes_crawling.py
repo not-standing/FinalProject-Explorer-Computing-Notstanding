@@ -2,9 +2,14 @@ import re
 from functools import partial
 
 from bs4 import BeautifulSoup
-from selenium.common.exceptions import WebDriverException
+from selenium.common.exceptions import (
+    ElementClickInterceptedException,
+    ElementNotInteractableException,
+    WebDriverException,
+)
+from selenium.webdriver.common.by import By
 
-from crawlers.browser import check_access, label_text, open_catalog, web_url
+from crawlers.browser import check_access, label_text, open_catalog, wait_for, web_url
 from crawlers.crawl_control import check_cancelled, crawl_sleep
 from crawlers.ticket_details import yes_address
 from crawlers.ticket_lists import click_visible, scroll_to_bottom
@@ -16,6 +21,58 @@ YES_DETAIL = '/html/body/div[5]/div[3]/div[1]/a'
 YES_MUSICAL = '/html/body/div[5]/div[3]/div[2]/div[1]/dl[1]/dd/div[2]'
 YES_APPLY = '/html/body/div[5]/div[3]/div[2]/div[2]/a[2]'
 YES_CARD = 'a[onclick*="jsf_base_GoToPerfDetail"]'
+SEOUL_TAB_XPATHS = (
+    '/html/body/div[5]/div[2]//a[normalize-space()="서울"]',
+    YES_SEOUL,
+    '//a[normalize-space()="서울" and not(ancestor::header) and not(ancestor::footer)]',
+)
+
+
+def _find_seoul_tab(driver):
+    for xpath in SEOUL_TAB_XPATHS:
+        for item in driver.find_elements(By.XPATH, xpath):
+            if item.is_displayed():
+                text = " ".join(item.text.split())
+                if not text or text == "서울":
+                    return item
+    return None
+
+
+def _is_seoul_active(driver):
+    tab = _find_seoul_tab(driver)
+    if tab is None:
+        return False
+    return bool(driver.execute_script("""
+        const el = arguments[0];
+        if (!el || !el.isConnected) return false;
+        const targets = [el, el.parentElement].filter(Boolean);
+        return targets.some(node => {
+            const cls = (node.className || '').toLowerCase();
+            return /\\b(on|active|sel|selected|current)\\b/.test(cls)
+                || node.getAttribute('aria-selected') === 'true'
+                || node.getAttribute('aria-current') === 'true';
+        });
+    """, tab))
+
+
+def _select_seoul_tab(driver):
+    wait_for(driver, "예스24 서울 탭 표시", lambda d: _find_seoul_tab(d) is not None, timeout=12, poll_frequency=0.4)
+    for _ in range(3):
+        check_cancelled()
+        tab = _find_seoul_tab(driver)
+        if tab is None:
+            break
+        driver.execute_script("arguments[0].scrollIntoView({block: 'center'});", tab)
+        crawl_sleep(0.4)
+        try:
+            tab.click()
+        except (ElementClickInterceptedException, ElementNotInteractableException):
+            driver.execute_script("arguments[0].click();", tab)
+        crawl_sleep(1.2)
+        if _is_seoul_active(driver):
+            return
+    click_visible(driver, YES_SEOUL, "예스24 서울 선택", scroll_pause=0.5, poll_frequency=0.5)
+    crawl_sleep(1.5)
 
 
 def parse_yes_list(html):
@@ -47,15 +104,17 @@ def yes_catalog(driver):
     open_catalog(driver, YES_MAIN_URL)
     crawl_sleep(1.0)
     open_catalog(driver, YES_URL)
+    crawl_sleep(0.8)
+    _select_seoul_tab(driver)
     click = partial(click_visible, driver, scroll_pause=0.5, poll_frequency=0.5)
-    click(YES_SEOUL, "예스24 서울 선택")
-    crawl_sleep(1.5)
     click(YES_DETAIL, "예스24 상세검색 열기")
     crawl_sleep(0.5)
     click(YES_MUSICAL, "예스24 뮤지컬 선택")
     crawl_sleep(0.5)
     click(YES_APPLY, "예스24 적용")
     crawl_sleep(1.5)
+    if not _is_seoul_active(driver):
+        _select_seoul_tab(driver)
     scroll_to_bottom(driver, pause_time=1.5, retry_pause=1.5)
     return parse_yes_list(driver.page_source)
 
