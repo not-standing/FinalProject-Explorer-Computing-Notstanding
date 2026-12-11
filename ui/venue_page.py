@@ -1,4 +1,5 @@
 import json
+import re
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
@@ -9,6 +10,10 @@ from selenium.common.exceptions import WebDriverException
 from ui.catalog_page import active_shows
 from crawlers.naver import crawl_blog, map_url, search_venue
 from services.venues import known_venue_point, ticket_venue_address, valid_seoul_point
+
+CORE_ADDRESS_RE = re.compile(
+    r"^(서울(?:특별시|시)?\s+[가-힣]+구\s+(?:[가-힣0-9]+동\s+)?[가-힣0-9·.-]+(?:로|길|동)\s+\d+(?:-\d+)?)"
+)
 
 
 @st.cache_data(ttl=3600, show_spinner=False)
@@ -21,16 +26,47 @@ def cached_naver_venue(query):
     return search_venue(query)
 
 
-@st.cache_data(ttl=86400, show_spinner=False)
-def geocode_address(address):
-    if not address:
-        return None
-    clean = address.split("(")[0].strip()
+def _address_candidates(address):
+    clean = re.sub(r"\([^)]*\)", " ", address or "")
+    clean = " ".join(clean.split()).strip()
     if not clean:
+        return []
+    candidates = [clean]
+    if match := CORE_ADDRESS_RE.match(clean):
+        core = match[1].strip()
+        if core and core not in candidates:
+            candidates.append(core)
+    return candidates
+
+
+def _arcgis_geocode(query):
+    url = "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?" + urlencode({
+        "SingleLine": query,
+        "countryCode": "KOR",
+        "maxLocations": 1,
+        "outSR": 4326,
+        "f": "json",
+    })
+    req = Request(url, headers={"User-Agent": "MusicalGuideApp/1.0"})
+    try:
+        with urlopen(req, timeout=6) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        for candidate in data.get("candidates", []):
+            loc = candidate.get("location") or {}
+            if point := valid_seoul_point(loc.get("y"), loc.get("x")):
+                return point
+    except Exception:
         return None
-    url = "https://nominatim.openstreetmap.org/search?" + urlencode(
-        {"q": clean, "format": "json", "limit": 1, "countrycodes": "kr"}
-    )
+    return None
+
+
+def _nominatim_geocode(query):
+    url = "https://nominatim.openstreetmap.org/search?" + urlencode({
+        "q": query,
+        "format": "json",
+        "limit": 1,
+        "countrycodes": "kr",
+    })
     req = Request(url, headers={"User-Agent": "MusicalGuideApp/1.0"})
     try:
         with urlopen(req, timeout=5) as resp:
@@ -39,6 +75,22 @@ def geocode_address(address):
             return valid_seoul_point(data[0].get("lat"), data[0].get("lon"))
     except Exception:
         return None
+    return None
+
+
+def geocode_address(address):
+    candidates = _address_candidates(address)
+    if not candidates:
+        return None
+    cache = st.session_state.setdefault("_geocode_cache", {})
+    key = candidates[0]
+    if key in cache:
+        return cache[key]
+    for query in candidates:
+        point = _arcgis_geocode(query) or _nominatim_geocode(query)
+        if point:
+            cache[key] = point
+            return point
     return None
 
 
