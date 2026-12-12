@@ -24,8 +24,7 @@
 │   ├── yes_crawling.py     # 예스24 티켓 목록·상세 수집
 │   ├── naver.py            # 네이버 블로그 조회 및 용어 검색 링크
 │   ├── naver_map.py        # 네이버 지도에서 장소 상세와 검색 목록 구분
-│   ├── naver_place.py      # 네이버 지도 상세 주소 및 장소 링크 해석
-│   └── debug_crawlers.py   # 크롤러 단독 실행 및 진단 CLI
+│   └── naver_place.py      # 네이버 지도 상세 주소 및 장소 링크 해석
 └── services/               # 데이터 모델·병합·지도·백그라운드 작업 계층
     ├── catalog.py          # Show 데이터 모델, 필터, CSV 생성
     ├── catalog_job.py      # 비동기 수집 스레드 작업 관리
@@ -45,19 +44,3 @@ Python 3.10 이상과 Google Chrome을 설치한 뒤 저장소 루트에서 실�
 python -m pip install -r requirements.txt
 python -m streamlit run app.py
 ```
-
-## GitHub & Streamlit Community Cloud 배포 방법
-
-1. 이 폴더의 모든 파일을 GitHub 저장소 루트에 업로드(Push)합니다.
-2. [Streamlit Community Cloud](https://share.streamlit.io/)에서 **Create app**을 누르고 저장소와 브랜치를 선택합니다.
-3. **Main file path**에 `app.py`를 지정하고 배포합니다. (`packages.txt`의 `chromium`, `chromium-driver`가 자동으로 설치됩니다.)
-
-> **팁:** 로컬 PC에서 공연 목록을 한 번 수집하면 루트에 `catalog_cache.json` 파일이 생성됩니다. 이 파일을 함께 GitHub에 올려두면 클라우드 배포 직후에도 별도 대기 시간 없이 초기 목록이 바로 표시됩니다.
-
-## 크롤링 진단
-
-```powershell
-python -m crawlers.debug_crawlers --site nol
-```
-
-진단 결과는 `crawl_debug/` 폴더 아래에 날짜별로 저장됩니다.
