@@ -1,0 +1,6 @@
+streamlit>=1.50,<2
+beautifulsoup4>=4.12,<5
+selenium>=4.26,<5
+pydeck>=0.9,<1
+tzdata>=2024.1
+webdriver-manager>=4,<5

@@ -1,0 +1,1961 @@
+{
+  "sources": {
+    "nol": {
+      "collected_at": "2026-12-12T23:37:33.019717+09:00",
+      "rows": [
+        {
+          "title": "뮤지컬 〈두 도시 이야기〉",
+          "place": "광림아트센터 BBCH홀",
+          "date": "26.11.11 ~ 27.02.08",
+          "link": "https://nol.yanolja.com/ticket/products/26013098",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26013098_p.gif",
+          "price": [
+            "VIP석 160,000원",
+            "R석 140,000원",
+            "S석 110,000원",
+            "A석 80,000원"
+          ],
+          "duration": "170분 (인터미션 20분 포함)",
+          "grade": "8세이상 관람가능",
+          "address": "서울시 강남구 논현로 163길 33 광림사회봉사관 7F BBCH홀"
+        },
+        {
+          "title": "뮤지컬 〈이상한 변호사 우영우〉",
+          "place": "티켓링크 1975 씨어터",
+          "date": "27.01.17 ~ 27.02.06",
+          "link": "https://nol.yanolja.com/ticket/products/26017428",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017428_p.gif",
+          "price": [
+            "VIP석 150,000원",
+            "R석 130,000원",
+            "S석 100,000원"
+          ],
+          "duration": "160분 (인터미션 20분 포함)",
+          "grade": "초등학생이상 관람가",
+          "address": "서울특별시 광진구 광나루로 441(능동) 티켓링크 1975 씨어터"
+        },
+        {
+          "title": "뮤지컬 〈레베카〉",
+          "place": "충무아트센터 대극장",
+          "date": "26.11.24 ~ 27.03.14",
+          "link": "https://nol.yanolja.com/ticket/products/26013993",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26013993_p.gif",
+          "price": [
+            "VIP석 180,000원",
+            "R석 150,000원",
+            "S석 120,000원",
+            "A석 90,000원"
+          ],
+          "duration": "170분 (인터미션 20분 포함)",
+          "grade": "8세이상 관람가능",
+          "address": "서울시 중구 퇴계로 387"
+        },
+        {
+          "title": "뮤지컬 〈오페라의 유령〉 40주년 스페셜 시즌 (Phantom of The Opera)",
+          "place": "블루스퀘어 우리은행홀",
+          "date": "26.12.18 ~ 27.02.28",
+          "link": "https://nol.yanolja.com/ticket/products/26013995",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26013995_p.gif",
+          "price": [
+            "VIP석 190,000원",
+            "R석 160,000원",
+            "S석 130,000원",
+            "A석 90,000원"
+          ],
+          "duration": "150분 (인터미션 20분 포함)",
+          "grade": "8세이상 관람가능",
+          "address": "서울특별시 용산구 이태원로 294 블루스퀘어(한남동)"
+        },
+        {
+          "title": "뮤지컬 〈모차르트!〉",
+          "place": "예술의전당 오페라극장",
+          "date": "27.01.16 ~ 27.03.14",
+          "link": "https://nol.yanolja.com/ticket/products/26017078",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017078_p.gif",
+          "price": [
+            "R석 180,000원",
+            "OP석 180,000원",
+            "S석 150,000원",
+            "A석 120,000원",
+            "B석 90,000원"
+          ],
+          "duration": "170분 (인터미션 20분 포함)",
+          "grade": "초등학생이상 관람가",
+          "address": "서울특별시 서초구 서초동 700번지"
+        },
+        {
+          "title": "뮤지컬 스위니토드(SWEENEY TODD) - 10주년",
+          "place": "디큐브 링크아트센터",
+          "date": "26.12.04 ~ 27.05.02",
+          "link": "https://nol.yanolja.com/ticket/products/26014509",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26014509_p.gif",
+          "price": [
+            "VIP석 180,000원",
+            "R석 150,000원",
+            "S석 110,000원",
+            "A석 80,000원"
+          ],
+          "duration": "170분 (인터미션 20분 포함)",
+          "grade": "14세 이상 관람가",
+          "address": "서울시 구로구 경인로 662 7층"
+        },
+        {
+          "title": "뮤지컬 〈미세스 다웃파이어〉",
+          "place": "GS아트센터",
+          "date": "26.12.03 ~ 27.02.21",
+          "link": "https://nol.yanolja.com/ticket/products/26014015",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26014015_p.gif",
+          "price": [
+            "VIP석 180,000원",
+            "OP석 180,000원",
+            "R석 150,000원",
+            "S석 120,000원",
+            "A석 90,000원"
+          ],
+          "duration": "175분 (인터미션 20분 포함)",
+          "grade": "8세이상 관람가능",
+          "address": "서울특별시 강남구 논현로 508(역삼동)"
+        },
+        {
+          "title": "뮤지컬 〈겨울왕국〉 한국 초연 (FROZEN The Musical)",
+          "place": "샤롯데씨어터",
+          "date": "26.08.13 ~ 27.03.01",
+          "link": "https://nol.yanolja.com/ticket/products/26007416",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26007416_p.gif",
+          "price": [
+            "VIP석 190,000원",
+            "R석 160,000원",
+            "S석 130,000원",
+            "A석 90,000원"
+          ],
+          "duration": "135분 (인터미션 20분 포함)",
+          "grade": "미취학아동입장불가",
+          "address": "서울특별시 송파구 잠실동 40-1"
+        },
+        {
+          "title": "뮤지컬 〈여신님이 보고 계셔〉",
+          "place": "NOL 유니플렉스 1관",
+          "date": "26.11.24 ~ 27.03.01",
+          "link": "https://nol.yanolja.com/ticket/products/26014511",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26014511_p.gif",
+          "price": [
+            "VIP석 88,000원",
+            "R석 77,000원",
+            "S석 55,000원"
+          ],
+          "duration": "120분",
+          "grade": "10세 이상 관람가",
+          "address": "서울특별시 종로구 동숭동 1-94"
+        },
+        {
+          "title": "최현우 30주년 기념 공연 - LEGACY",
+          "place": "올림픽공원 우리금융아트홀",
+          "date": "26.11.28 ~ 27.01.03",
+          "link": "https://nol.yanolja.com/ticket/products/26007874",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26007874_p.gif",
+          "price": [
+            "VIP석 110,000원",
+            "R석 99,000원",
+            "S석 77,000원"
+          ],
+          "duration": "110분",
+          "grade": "8세이상 관람가능",
+          "address": "서울특별시 송파구 올림픽로 424 올림픽공원"
+        },
+        {
+          "title": "뮤지컬 워더링하이츠(WUTHERING HEIGHTS) - 월드 프리미어",
+          "place": "예술의전당 CJ 토월극장",
+          "date": "27.01.26 ~ 27.02.28",
+          "link": "https://nol.yanolja.com/ticket/products/26017294",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017294_p.gif",
+          "price": [
+            "R석 150,000원",
+            "S석 110,000원",
+            "A석 70,000원"
+          ],
+          "duration": "170분 (인터미션 20분 포함)",
+          "grade": "중학생이상 관람가",
+          "address": "서울특별시 서초구 서초동 700번지"
+        },
+        {
+          "title": "뮤지컬 〈빨래〉 - 32차 프로덕션",
+          "place": "NOL 유니플렉스 2관",
+          "date": "26.06.11 ~ 27.02.21",
+          "link": "https://nol.yanolja.com/ticket/products/26007159",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26007159_p.gif",
+          "price": [
+            "R석 77,000원",
+            "S석 55,000원"
+          ],
+          "duration": "165분 (인터미션 15분 포함)",
+          "grade": "14세 이상 관람가",
+          "address": "서울특별시 종로구 동숭동 1-94"
+        },
+        {
+          "title": "뮤지컬 〈시카고〉",
+          "place": "LG아트센터 서울 LG SIGNATURE 홀",
+          "date": "26.12.05 ~ 27.03.14",
+          "link": "https://nol.yanolja.com/ticket/products/L0000150",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/L0/L0000150_p.gif",
+          "price": [
+            "OP석 170,000원",
+            "VIP석 170,000원",
+            "시카고석 160,000원",
+            "R석 150,000원",
+            "S석 110,000원",
+            "A석 80,000원"
+          ],
+          "duration": "145분 (인터미션 20분 포함)",
+          "grade": "14세 이상 관람가",
+          "address": "서울시 강서구 마곡중앙로 136"
+        },
+        {
+          "title": "국립극장 마당놀이 〈춘풍처도 온다〉",
+          "place": "국립극장 하늘극장",
+          "date": "26.11.27 ~ 27.01.24",
+          "link": "https://nol.yanolja.com/ticket/products/26009842",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26009842_p.gif",
+          "price": [
+            "전석 70,000원"
+          ],
+          "duration": "120분",
+          "grade": "초등학생이상 관람가",
+          "address": "서울 중구 장충단로 59"
+        },
+        {
+          "title": "프랑스 뮤지컬 〈로미오와 줄리엣〉",
+          "place": "한전아트센터",
+          "date": "26.12.01 ~ 27.01.31",
+          "link": "https://nol.yanolja.com/ticket/products/26015424",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26015424_p.gif",
+          "price": [
+            "VIP석 165,000원",
+            "R석 143,000원",
+            "S석 110,000원",
+            "A석 88,000원"
+          ],
+          "duration": "150분 (인터미션 20분 포함)",
+          "grade": "만 8세이상",
+          "address": "서울시 서초구 효령로 72길 60 (서초 2동 1355)"
+        },
+        {
+          "title": "뮤지컬 〈해밀턴〉 내한공연 - 서울 (Musical HAMILTON)",
+          "place": "세종문화회관 대극장",
+          "date": "27.01.21 ~ 27.03.20",
+          "link": "https://nol.yanolja.com/ticket/products/26015650",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26015650_p.gif",
+          "price": [
+            "VIP석 220,000원",
+            "R석 180,000원",
+            "S석 140,000원",
+            "A석 100,000원",
+            "B석 70,000원"
+          ],
+          "duration": "170분 (인터미션 20분 포함)",
+          "grade": "중학생이상 관람가",
+          "address": "서울특별시 종로구 세종대로 175(세종로)"
+        },
+        {
+          "title": "뮤지컬 〈렛미플라이〉",
+          "place": "두산아트센터 연강홀",
+          "date": "26.10.06 ~ 27.01.03",
+          "link": "https://nol.yanolja.com/ticket/products/26012259",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26012259_p.gif",
+          "price": [
+            "R석 88,000원",
+            "S석 66,000원"
+          ],
+          "duration": "120분",
+          "grade": "8세이상 관람가능",
+          "address": "서울특별시 종로구 종로33길 15"
+        },
+        {
+          "title": "뮤지컬 〈아가사 AGATHA〉",
+          "place": "NOL 서경스퀘어 스콘 1관",
+          "date": "26.12.09 ~ 27.02.28",
+          "link": "https://nol.yanolja.com/ticket/products/26015729",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26015729_p.gif",
+          "price": [
+            "R석 80,000원",
+            "S석 60,000원"
+          ],
+          "duration": "135분 (인터미션 15분 포함)",
+          "grade": "12세이상",
+          "address": "서울 종로구 동숭길 148"
+        },
+        {
+          "title": "뮤지컬 〈김종욱 찾기〉",
+          "place": "대학로 틴틴홀",
+          "date": "26.03.07 ~ 26.12.31",
+          "link": "https://nol.yanolja.com/ticket/products/26003258",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26003258_p.gif",
+          "price": [
+            "전석 50,000원"
+          ],
+          "duration": "100분",
+          "grade": "만 7세이상",
+          "address": "서울특별시 종로구 동숭동 1-97"
+        },
+        {
+          "title": "〈슬립노모어 서울〉 (Sleep No More Seoul)",
+          "place": "매키탄 호텔 (The McKithan Hotel)",
+          "date": "25.07.24 ~ 26.12.31",
+          "link": "https://nol.yanolja.com/ticket/products/25008376",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/25/25008376_p.gif",
+          "price": [
+            "Maximilian’s Circle 2인 720,000원",
+            "Maximilian’s Circle 1인 360,000원",
+            "Ruby’s Guest 240,000원",
+            "Entry Time 18:45 200,000원",
+            "Entry Time 19:00 190,000원",
+            "Entry Time 19:15 180,000원",
+            "Entry Time 19:30 170,000원",
+            "Entry Time 19:45 160,000원",
+            "Entry Time 13:45 200,000원",
+            "Entry Time 14:00 190,000원",
+            "Entry Time 14:15 180,000원",
+            "Entry Time 14:30 170,000원",
+            "Entry Time 14:45 160,000원",
+            "Entry Time 14:45 200,000원",
+            "Entry Time 15:00 190,000원",
+            "Entry Time 15:15 180,000원",
+            "Entry Time 15:30 170,000원",
+            "Entry Time 15:45 160,000원"
+          ],
+          "duration": "180분",
+          "grade": "만 19세 이상 관람가",
+          "address": "서울특별시 중구 퇴계로 212(필동2가)"
+        },
+        {
+          "title": "뮤지컬 〈크리스마스 캐럴〉",
+          "place": "세종문화회관 M씨어터",
+          "date": "26.12.02 ~ 26.12.27",
+          "link": "https://nol.yanolja.com/ticket/products/P0004481",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/P0/P0004481_p.gif",
+          "price": [
+            "R석 80,000원",
+            "S석 60,000원"
+          ],
+          "duration": "100분",
+          "grade": "5세이상 관람가",
+          "address": "서울특별시 종로구 세종대로 175(세종로)"
+        },
+        {
+          "title": "뮤지컬 〈언더 문보우〉",
+          "place": "NOL 서경스퀘어 스콘 2관",
+          "date": "26.12.12 ~ 27.02.28",
+          "link": "https://nol.yanolja.com/ticket/products/26015902",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26015902_p.gif",
+          "price": [
+            "R석 77,000원",
+            "S석 55,000원"
+          ],
+          "duration": "110분",
+          "grade": "14세 이상 관람가",
+          "address": "서울 종로구 동숭길 148"
+        },
+        {
+          "title": "뮤지컬 〈사춘기〉",
+          "place": "예그린씨어터",
+          "date": "26.11.09 ~ 27.01.31",
+          "link": "https://nol.yanolja.com/ticket/products/26013198",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26013198_p.gif",
+          "price": [
+            "전석 66,000원"
+          ],
+          "duration": "100분",
+          "grade": "중학생이상 관람가",
+          "address": "서울특별시 종로구 동숭동 1-8"
+        },
+        {
+          "title": "뮤지컬 〈콰이어 오브 맨〉",
+          "place": "NOL 씨어터 대학로 우리투자증권홀",
+          "date": "26.09.18 ~ 27.01.03",
+          "link": "https://nol.yanolja.com/ticket/products/26009193",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26009193_p.gif",
+          "price": [
+            "R석 99,000원",
+            "S석 77,000원",
+            "A석 66,000원"
+          ],
+          "duration": "100분",
+          "grade": "14세 이상 관람가",
+          "address": "서울특별시 종로구 동숭길 100"
+        },
+        {
+          "title": "쇼뮤지컬 ［와일드 와일드］",
+          "place": "와일드 와일드 전용관 (명보아트홀)",
+          "date": "25.06.13 ~ 27.01.31",
+          "link": "https://nol.yanolja.com/ticket/products/25006677",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/25/25006677_p.gif",
+          "price": [
+            "WILDEVENT석 149,000원",
+            "WILDWILD석 119,000원",
+            "WILD석 96,000원",
+            "R석 79,000원",
+            "시야방해석 66,000원"
+          ],
+          "duration": "75분",
+          "grade": "만 19세 이상 관람가",
+          "address": "서울특별시 중구 마른내로 47(초동) 지하 1층"
+        },
+        {
+          "title": "뮤지컬 〈앨런 튜링〉",
+          "place": "예스24아트원 1관",
+          "date": "26.12.16 ~ 27.03.14",
+          "link": "https://nol.yanolja.com/ticket/products/26014988",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26014988_p.gif",
+          "price": [
+            "R석 77,000원",
+            "S석 55,000원"
+          ],
+          "duration": "100분",
+          "grade": "12세이상",
+          "address": "서울특별시 종로구 동숭동 1-181 대학로 아트원씨어터"
+        },
+        {
+          "title": "2026 뮤지컬 헝키쇼 (HUNKY SHOW)",
+          "place": "스타스테이지",
+          "date": "25.04.25 ~ 27.01.31",
+          "link": "https://nol.yanolja.com/ticket/products/25003978",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/25/25003978_p.gif",
+          "price": [
+            "VIP석 88,000원",
+            "R석 77,000원"
+          ],
+          "duration": "90분",
+          "grade": "만 19세 이상 관람가",
+          "address": "서울 종로구 대학로 12길 15. 지하2층(동숭동)"
+        },
+        {
+          "title": "식스 더 뮤지컬(SIX THE MUSICAL)",
+          "place": "홍익대 대학로 아트센터 대극장",
+          "date": "26.12.15 ~ 27.03.01",
+          "link": "https://nol.yanolja.com/ticket/products/26016751",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016751_p.gif",
+          "price": [
+            "OP석 120,000원",
+            "VIP석 120,000원",
+            "R석 90,000원",
+            "S석 60,000원"
+          ],
+          "duration": "80분",
+          "grade": "14세 이상 관람가",
+          "address": "서울특별시 종로구 대학로 57(연건동) , 홍익대 대학로 아트센터"
+        },
+        {
+          "title": "뮤지컬 〈닥터 두리틀〉",
+          "place": "NOL 씨어터 대학로 우리카드홀",
+          "date": "26.11.26 ~ 27.01.24",
+          "link": "https://nol.yanolja.com/ticket/products/26015064",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26015064_p.gif",
+          "price": [
+            "OP석 120,000원",
+            "VIP석 120,000원",
+            "R석 90,000원",
+            "S석 60,000원"
+          ],
+          "duration": "110분",
+          "grade": "8세이상 관람가능",
+          "address": "서울특별시 종로구 동숭길 100"
+        },
+        {
+          "title": "2026 국립정동극장 예술단 〈아리랑〉",
+          "place": "국립정동극장",
+          "date": "26.12.02 ~ 26.12.27",
+          "link": "https://nol.yanolja.com/ticket/products/26014957",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26014957_p.gif",
+          "price": [
+            "전석 60,000원"
+          ],
+          "duration": "80분",
+          "grade": "5세이상 관람가",
+          "address": "서울 중구 정동길 43 (정동)"
+        },
+        {
+          "title": "2026 난타(NANTA) - 명동",
+          "place": "명동난타극장",
+          "date": "22.07.08 ~ 26.12.31",
+          "link": "https://nol.yanolja.com/ticket/products/22006637",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/22/22006637_p.gif",
+          "price": [
+            "VIP석 70,000원",
+            "S석 60,000원",
+            "A석 50,000원"
+          ],
+          "duration": "90분",
+          "grade": "12개월이상 관람가능",
+          "address": "서울시 중구 명동2가 50-14 유네스코빌딩 3층"
+        },
+        {
+          "title": "쇼뮤지컬 터치 파이브 〈TOUCH FIVE〉",
+          "place": "터치파이브 전용관",
+          "date": "24.11.08 ~ 27.01.31",
+          "link": "https://nol.yanolja.com/ticket/products/24014659",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/24/24014659_p.gif",
+          "price": [
+            "VVIP(이벤트석) 129,000원",
+            "VIP석 110,000원",
+            "R석 99,000원",
+            "SPECIAL ROOM 800,000원"
+          ],
+          "duration": "70분",
+          "grade": "19세 이상 관람가능",
+          "address": "서울특별시 마포구 와우산로 76-1(서교동) B1,B2"
+        },
+        {
+          "title": "어느겨울의광장",
+          "place": "열린극장",
+          "date": "27.01.05 ~ 27.01.10",
+          "link": "https://nol.yanolja.com/ticket/products/26017062",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017062_p.gif",
+          "price": [
+            "전석 50,000원"
+          ],
+          "duration": "80분",
+          "grade": "만 7세이상",
+          "address": "서울특별시 종로구 창경궁로 258-12 남양빌딩 지하"
+        },
+        {
+          "title": "뮤지컬 썸데이",
+          "place": "무하아트센터",
+          "date": "24.06.05 ~ 27.01.31",
+          "link": "https://nol.yanolja.com/ticket/products/24007874",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/24/24007874_p.gif",
+          "price": [
+            "전석 55,000원"
+          ],
+          "duration": "100분",
+          "grade": "만 7세이상",
+          "address": "서울특별시 종로구 이화장길 72(동숭동) 지하 1층"
+        },
+        {
+          "title": "뮤지컬 바람으로의 여행",
+          "place": "대학로 스튜디오 블루",
+          "date": "26.11.06 ~ 27.01.10",
+          "link": "https://nol.yanolja.com/ticket/products/26008744",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26008744_p.gif",
+          "price": [
+            "전석 50,000원"
+          ],
+          "duration": "125분",
+          "grade": "만 7세이상",
+          "address": "서울특별시 종로구 대학로8가길 80(동숭동) 대학로 스튜디오 블루"
+        },
+        {
+          "title": "2026 뮤지컬 〈미드나잇:액터뮤지션〉 - THE FINAL",
+          "place": "NOL 유니플렉스 3관",
+          "date": "26.12.01 ~ 27.01.03",
+          "link": "https://nol.yanolja.com/ticket/products/26016165",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016165_p.gif",
+          "price": [
+            "일반석 70,000원"
+          ],
+          "duration": "100분",
+          "grade": "중학생이상 관람가",
+          "address": "서울 종로구 대학로12길 64"
+        },
+        {
+          "title": "인사이드 더 플레이 : 카지노X",
+          "place": "롯데시네마 에비뉴엘",
+          "date": "26.11.20 ~ 27.04.25",
+          "link": "https://nol.yanolja.com/ticket/products/26014816",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26014816_p.gif",
+          "price": [
+            "로얄 클럽 129,000원",
+            "마시모 클럽 89,000원",
+            "엘리트 클럽 69,000원"
+          ],
+          "duration": "150분",
+          "grade": "만 15세이상",
+          "address": "서울특별시 중구 남대문로 73(남대문로2가) 6층 롯데시네마 에비뉴엘"
+        },
+        {
+          "title": "쥬크박스 뮤지컬 〈쇼 머스트 고 온 in 대학로〉",
+          "place": "대학로 한성아트홀 2관",
+          "date": "26.11.06 ~ 27.01.17",
+          "link": "https://nol.yanolja.com/ticket/products/26013092",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26013092_p.gif",
+          "price": [
+            "전석 66,000원"
+          ],
+          "duration": "109분",
+          "grade": "만 7세이상",
+          "address": "서울시 종로구 창경궁로 254"
+        },
+        {
+          "title": "코믹 마샬아츠 퍼포먼스 〈점프 JUMP〉",
+          "place": "명보아트홀 지하3층 점프 전용극장",
+          "date": "24.11.01 ~ 27.02.28",
+          "link": "https://nol.yanolja.com/ticket/products/24015236",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/24/24015236_p.gif",
+          "price": [
+            "VIP석 70,000원",
+            "R석 60,000원",
+            "S석 50,000원"
+          ],
+          "duration": "80분",
+          "grade": "36개월이상 관람가능",
+          "address": "서울특별시 중구 초동 18-5 (마른내로 47)"
+        },
+        {
+          "title": "The Mission: K",
+          "place": "세종문화회관 대극장",
+          "date": "27.01.13 ~ 27.01.17",
+          "link": "https://nol.yanolja.com/ticket/products/P0004950",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/P0/P0004950_p.gif",
+          "price": [
+            "VIP석 170,000원",
+            "R석 150,000원",
+            "S석 130,000원",
+            "A석 100,000원",
+            "B석 70,000원"
+          ],
+          "duration": "140분 (인터미션 20분 포함)",
+          "grade": "7세 이상 관람가능",
+          "address": "서울특별시 종로구 세종대로 175(세종로)"
+        },
+        {
+          "title": "난타(NANTA) - 홍대공연",
+          "place": "홍대난타극장",
+          "date": "23.11.16 ~ 27.03.31",
+          "link": "https://nol.yanolja.com/ticket/products/23012005",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/23/23012005_p.gif",
+          "price": [
+            "VIP석 70,000원",
+            "S석 60,000원",
+            "A석 50,000원"
+          ],
+          "duration": "90분",
+          "grade": "12개월이상 관람가능",
+          "address": "서울특별시 마포구 양화로16길 29 (서교동 357-4)"
+        },
+        {
+          "title": "뮤지컬 〈현혹〉 낭독 공연",
+          "place": "성수아트홀",
+          "date": "26.12.23 ~ 26.12.23",
+          "link": "https://nol.yanolja.com/ticket/products/26017502",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017502_p.gif",
+          "price": [
+            "R석 20,000원",
+            "S석 15,000원"
+          ],
+          "duration": "100분",
+          "grade": "8세이상 관람가능",
+          "address": "서울 성동구 성수동1가 656-323번지"
+        },
+        {
+          "title": "［슈가데이#8］ 뮤지컬 〈렛미플라이〉",
+          "place": "두산아트센터 연강홀",
+          "date": "26.12.17 ~ 26.12.17",
+          "link": "https://nol.yanolja.com/ticket/products/26016519",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016519_p.gif",
+          "price": [
+            "R석 52,800원(12.10~12.15 예매 시까지 44,000원)",
+            "S석 39,600원(12.10~12.15 예매 시까지 33,000원)"
+          ],
+          "duration": "120분",
+          "grade": "8세이상 관람가능",
+          "address": "서울특별시 종로구 종로33길 15"
+        },
+        {
+          "title": "뮤지컬 〈다이스〉 낭독공연",
+          "place": "KT＆G 상상마당 대치아트홀",
+          "date": "26.12.31 ~ 26.12.31",
+          "link": "https://nol.yanolja.com/ticket/products/26016063",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016063_p.gif",
+          "price": [
+            "전석 20,000원"
+          ],
+          "duration": "120분",
+          "grade": "중학생이상 관람가",
+          "address": "서울시 강남구 대치동 1002 KT＆G타워 3층"
+        },
+        {
+          "title": "2027 난타(NANTA) 30주년 - 명동",
+          "place": "명동난타극장",
+          "date": "27.01.01 ~ 27.03.31",
+          "link": "https://nol.yanolja.com/ticket/products/26014208",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26014208_p.gif",
+          "price": [
+            "VIP석 70,000원",
+            "S석 60,000원",
+            "A석 50,000원"
+          ],
+          "duration": "90분",
+          "grade": "12개월이상 관람가능",
+          "address": "서울시 중구 명동2가 50-14 유네스코빌딩 3층"
+        },
+        {
+          "title": "인사이드 미",
+          "place": "JTN 아트홀 2관",
+          "date": "24.01.01 ~ 27.01.31",
+          "link": "https://nol.yanolja.com/ticket/products/23018498",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/23/23018498_p.gif",
+          "price": [
+            "전석 50,000원"
+          ],
+          "duration": "110분",
+          "grade": "8세이상 관람가능",
+          "address": "서울특별시 종로구 이화장길 26 (이화동) JTN 아트홀 2관"
+        },
+        {
+          "title": "2026 대형 뮤지컬 낭독공연 〈뮤지컬 소현, 새벽을 연 자〉",
+          "place": "백암아트홀",
+          "date": "26.12.30 ~ 26.12.30",
+          "link": "https://nol.yanolja.com/ticket/products/26017095",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017095_p.gif",
+          "price": [
+            "전석 20,000원"
+          ],
+          "duration": "100분",
+          "grade": "초등학생이상 관람가",
+          "address": "서울특별시 강남구 삼성동 170-5"
+        },
+        {
+          "title": "오늘도 빨간 불",
+          "place": "나인진홀 3관",
+          "date": "26.12.09 ~ 26.12.13",
+          "link": "https://nol.yanolja.com/ticket/products/26016688",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016688_p.gif",
+          "price": [
+            "전석 40,000원"
+          ],
+          "duration": "90분",
+          "grade": "12세이상",
+          "address": "서울특별시 종로구 동숭길 47(동숭동) 5F 나인진홀 3관"
+        },
+        {
+          "title": "카라마조프 패러다임",
+          "place": "플랫폼74",
+          "date": "26.12.19 ~ 26.12.27",
+          "link": "https://nol.yanolja.com/ticket/products/26016391",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016391_p.gif",
+          "price": [
+            "전석 40,000원"
+          ],
+          "duration": "80분",
+          "grade": "12세이상",
+          "address": "서울특별시 종로구 동숭길 74 (동숭동) 지층 플랫폼74"
+        },
+        {
+          "title": "페인터즈 - 광화문전용관(~1월)",
+          "place": "광화문 전용관(경향아트힐)",
+          "date": "22.11.01 ~ 27.01.31",
+          "link": "https://nol.yanolja.com/ticket/products/22014959",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/22/22014959_p.gif",
+          "price": [
+            "VIP석 70,000원",
+            "R석 60,000원",
+            "S석 50,000원"
+          ],
+          "duration": "75분",
+          "grade": "전체관람가",
+          "address": "서울특별시 중구 정동길 3 (정동) 경향아트힐 5관"
+        },
+        {
+          "title": "용산문화재단 출범기념 뮤지컬 〈크리스마스 캐롤〉 비지정 특가",
+          "place": "용산아트홀 대극장 미르",
+          "date": "26.12.12 ~ 26.12.26",
+          "link": "https://nol.yanolja.com/ticket/products/26017552",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017552_p.gif",
+          "price": [
+            "R석 42,000원",
+            "S석 30,000원",
+            "A석 12,000원"
+          ],
+          "duration": "100분",
+          "grade": "만 7세이상",
+          "address": "서울 용산구 녹사평대로 150 용산아트홀"
+        },
+        {
+          "title": "뮤지컬 〈윌리엄과 윌리엄의 윌리엄들〉",
+          "place": "대학로 TOM(티오엠) 1관",
+          "date": "26.12.10 ~ 27.01.03",
+          "link": "https://nol.yanolja.com/ticket/products/26017535",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017535_p.gif",
+          "price": [
+            "R석 42,000원",
+            "S석 27,500원"
+          ],
+          "duration": "100분",
+          "grade": "10세 이상 관람가",
+          "address": "서울특별시 종로구 대학로8가길 85 대학로문화공간"
+        },
+        {
+          "title": "선택할수없는시대",
+          "place": "대학로 다케이씨어터",
+          "date": "26.12.11 ~ 26.12.13",
+          "link": "https://nol.yanolja.com/ticket/products/26016699",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016699_p.gif",
+          "price": [
+            "전석 50,000원"
+          ],
+          "duration": "100분",
+          "grade": "12세이상",
+          "address": "서울특별시 종로구 창경궁로 259 (명륜2가) 2층"
+        },
+        {
+          "title": "국립창극단 〈춘향〉",
+          "place": "국립극장 해오름극장",
+          "date": "27.06.24 ~ 27.06.27",
+          "link": "https://nol.yanolja.com/ticket/products/26016525",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016525_p.gif",
+          "price": [
+            "VIP석 80,000원",
+            "R석 60,000원",
+            "S석 40,000원",
+            "A석 20,000원"
+          ],
+          "duration": "150분 (인터미션 20분 포함)",
+          "grade": "고등학생이상 관람가",
+          "address": "서울 중구 장충단로 59"
+        },
+        {
+          "title": "뮤지컬 〈써니텐〉 - JTN 아트홀 1관",
+          "place": "JTN 아트홀 1관",
+          "date": "25.03.07 ~ 27.01.10",
+          "link": "https://nol.yanolja.com/ticket/products/25002567",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/25/25002567_p.gif",
+          "price": [
+            "전석 66,000원"
+          ],
+          "duration": "100분",
+          "grade": "10세 이상 관람가",
+          "address": ""
+        },
+        {
+          "title": "힙합 뮤지컬 〈킬링 맥벌스〉",
+          "place": "소극장 공유",
+          "date": "26.12.17 ~ 27.01.03",
+          "link": "https://nol.yanolja.com/ticket/products/26016385",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016385_p.gif",
+          "price": [
+            "자유석 30,000원"
+          ],
+          "duration": "60분",
+          "grade": "만 12세이상",
+          "address": "서울특별시 종로구 창경궁로 303 (혜화동 37-1)"
+        },
+        {
+          "title": "뮤지컬 〈엠. 버터플라이〉",
+          "place": "예스24스테이지 1관",
+          "date": "26.09.22 ~ 26.12.13",
+          "link": "https://nol.yanolja.com/ticket/products/26011453",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26011453_p.gif",
+          "price": [
+            "R석 75,000원",
+            "S석 55,000원",
+            "A석 40,000원"
+          ],
+          "duration": "110분",
+          "grade": "17세 이상 관람가",
+          "address": "서울시 종로구 대학로 12길 21"
+        },
+        {
+          "title": "창작뮤지컬 드리머스",
+          "place": "세종문화회관 M씨어터",
+          "date": "26.12.30 ~ 26.12.31",
+          "link": "https://nol.yanolja.com/ticket/products/P0004944",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/P0/P0004944_p.gif",
+          "price": [
+            "전석 50,000원"
+          ],
+          "duration": "70분",
+          "grade": "12개월이상 관람가능",
+          "address": "서울특별시 종로구 세종대로 175(세종로)"
+        },
+        {
+          "title": "2026 뮤지컬 윈디시티",
+          "place": "윤당아트홀",
+          "date": "26.12.21 ~ 26.12.30",
+          "link": "https://nol.yanolja.com/ticket/products/26017665",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017665_p.gif",
+          "price": [
+            "전석 70,000원",
+            "전석 80,000원"
+          ],
+          "duration": "110분",
+          "grade": "만 9세이상",
+          "address": "서울특별시 강남구 언주로 844 윤당빌딩"
+        },
+        {
+          "title": "뮤지컬 〈황홀한 그림자〉",
+          "place": "대학로 SH아트홀",
+          "date": "27.01.21 ~ 27.04.04",
+          "link": "https://nol.yanolja.com/ticket/products/26017658",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017658_p.gif",
+          "price": [],
+          "duration": "100분",
+          "grade": "만 13세이상",
+          "address": ""
+        },
+        {
+          "title": "뮤지컬 ‘오렌지 스카이’",
+          "place": "달밤엔씨어터",
+          "date": "26.12.24 ~ 26.12.25",
+          "link": "https://nol.yanolja.com/ticket/products/26017543",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017543_p.gif",
+          "price": [
+            "전석 50,000원"
+          ],
+          "duration": "100분",
+          "grade": "만 10세이상",
+          "address": "서울특별시 종로구 혜화동 194"
+        },
+        {
+          "title": "동망",
+          "place": "더씨어터",
+          "date": "26.12.19 ~ 26.12.20",
+          "link": "https://nol.yanolja.com/ticket/products/26017483",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017483_p.gif",
+          "price": [
+            "전석 30,000원"
+          ],
+          "duration": "80분",
+          "grade": "만 6세이상",
+          "address": ""
+        },
+        {
+          "title": "페인터즈 - 광화문전용관",
+          "place": "광화문 전용관(경향아트힐)",
+          "date": "27.02.01 ~ 28.12.31",
+          "link": "https://nol.yanolja.com/ticket/products/26017335",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017335_p.gif",
+          "price": [],
+          "duration": "75분",
+          "grade": "전체관람가",
+          "address": ""
+        },
+        {
+          "title": "스테이지 뮤지컬〈오늘도,온에어〉",
+          "place": "스페이스 학동",
+          "date": "26.12.18 ~ 26.12.20",
+          "link": "https://nol.yanolja.com/ticket/products/26017284",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017284_p.gif",
+          "price": [
+            "전석 40,000원"
+          ],
+          "duration": "80분",
+          "grade": "만 11세이상",
+          "address": "서울 강남구 학동로 105 지하2층"
+        },
+        {
+          "title": "［로터리 티켓］ 뮤지컬 〈두 도시 이야기〉",
+          "place": "광림아트센터 BBCH홀",
+          "date": "26.12.16 ~ 26.12.27",
+          "link": "https://nol.yanolja.com/ticket/products/26017076",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26017076_p.gif",
+          "price": [
+            "응모권 50,000원"
+          ],
+          "duration": "150분 (인터미션 20분 포함)",
+          "grade": "8세이상 관람가능",
+          "address": "서울시 강남구 논현로 163길 33 광림사회봉사관 7F BBCH홀"
+        },
+        {
+          "title": "오리지널 판타지뮤지컬［비도크］",
+          "place": "공간 아울",
+          "date": "26.12.17 ~ 26.12.27",
+          "link": "https://nol.yanolja.com/ticket/products/26016739",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016739_p.gif",
+          "price": [
+            "전석 60,000원"
+          ],
+          "duration": "90분",
+          "grade": "10세 이상 관람가",
+          "address": "서울특별시 종로구 동숭동 1-27"
+        },
+        {
+          "title": "국립창극단 〈절창Ⅶ〉",
+          "place": "국립극장 달오름극장",
+          "date": "27.03.17 ~ 27.03.18",
+          "link": "https://nol.yanolja.com/ticket/products/26016505",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016505_p.gif",
+          "price": [
+            "R석 40,000원",
+            "S석 30,000원"
+          ],
+          "duration": "100분",
+          "grade": "초등학생이상 관람가",
+          "address": "서울 중구 장충단로 59"
+        },
+        {
+          "title": "뮤지컬 너 하나만 보여",
+          "place": "R＆J 씨어터",
+          "date": "26.12.30 ~ 27.01.10",
+          "link": "https://nol.yanolja.com/ticket/products/26016503",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26016503_p.gif",
+          "price": [
+            "자유석 35,000원"
+          ],
+          "duration": "80분",
+          "grade": "만 12세이상",
+          "address": "서울특별시 종로구 낙산길 14 (동숭동) (구.연진아트홀)"
+        },
+        {
+          "title": "국립창극단 〈리어〉",
+          "place": "국립극장 달오름극장",
+          "date": "27.04.14 ~ 27.04.22",
+          "link": "https://nol.yanolja.com/ticket/products/26015991",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26015991_p.gif",
+          "price": [
+            "R석 50,000원",
+            "S석 35,000원",
+            "A석 20,000원"
+          ],
+          "duration": "180분 (인터미션 15분 포함)",
+          "grade": "초등학생이상 관람가",
+          "address": ""
+        },
+        {
+          "title": "언제는 행복하지 않은 순간이 있었나요",
+          "place": "엠스테이지 2관",
+          "date": "26.11.11 ~ 27.01.31",
+          "link": "https://nol.yanolja.com/ticket/products/26015982",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26015982_p.gif",
+          "price": [
+            "전석 60,000원"
+          ],
+          "duration": "140분",
+          "grade": "전체관람가",
+          "address": "서울특별시 종로구 인사동길 34-1(관훈동) 지하2층 엠스테이지 2관"
+        },
+        {
+          "title": "비트드라마 ［블랙홀_BLACK HOLE］",
+          "place": "소극장 성북오름",
+          "date": "26.12.21 ~ 26.12.31",
+          "link": "https://nol.yanolja.com/ticket/products/26015888",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26015888_p.gif",
+          "price": [
+            "전석 40,000원"
+          ],
+          "duration": "80분",
+          "grade": "전체관람가",
+          "address": ""
+        },
+        {
+          "title": "뮤지컬 〈레베카〉 자막 안경 예약 서비스",
+          "place": "충무아트센터 대극장",
+          "date": "26.11.24 ~ 27.03.14",
+          "link": "https://nol.yanolja.com/ticket/products/26014627",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26014627_p.gif",
+          "price": [
+            "자막안경 15,000원"
+          ],
+          "duration": "170분 (인터미션 20분 포함)",
+          "grade": "8세이상 관람가능",
+          "address": "서울시 중구 퇴계로 387"
+        },
+        {
+          "title": "블루스퀘어 우리은행홀 오페라글라스 사전 예약 〈오페라의 유령〉",
+          "place": "블루스퀘어 우리은행홀",
+          "date": "26.12.18 ~ 27.02.28",
+          "link": "https://nol.yanolja.com/ticket/products/26014326",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26014326_p.gif",
+          "price": [
+            "오페라글라스 5,000원"
+          ],
+          "duration": "150분 (인터미션 20분 포함)",
+          "grade": "8세이상 관람가능",
+          "address": "서울특별시 용산구 이태원로 294 블루스퀘어(한남동)"
+        },
+        {
+          "title": "뮤지컬 〈레베카〉 공연예매권",
+          "place": "충무아트센터 대극장",
+          "date": "26.11.24 ~ 27.03.14",
+          "link": "https://nol.yanolja.com/ticket/products/26014207",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26014207_p.gif",
+          "price": [
+            "VIP석 180,000원",
+            "R석 150,000원"
+          ],
+          "duration": "170분 (인터미션 20분 포함)",
+          "grade": "8세이상 관람가능",
+          "address": "서울시 중구 퇴계로 387"
+        },
+        {
+          "title": "뮤지컬 〈담배가게 아가씨〉",
+          "place": "CKL스테이지",
+          "date": "26.12.13 ~ 26.12.20",
+          "link": "https://nol.yanolja.com/ticket/products/26014045",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26014045_p.gif",
+          "price": [
+            "전석 70,000원"
+          ],
+          "duration": "90분",
+          "grade": "12세이상",
+          "address": "서울특별시 중구 청계천로 40 (다동) CKL 기업지원센터 지하 1층 CKL 스테이지"
+        },
+        {
+          "title": "뮤지컬 바울",
+          "place": "명륜아트홀",
+          "date": "26.11.19 ~ 27.01.30",
+          "link": "https://nol.yanolja.com/ticket/products/26013774",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26013774_p.gif",
+          "price": [
+            "균등석 60,000원"
+          ],
+          "duration": "100분",
+          "grade": "만 8세이상",
+          "address": "서울특별시 종로구 성균관로 48-2(명륜1가) 명륜아트홀"
+        },
+        {
+          "title": "맨틱 : 더 넥스트 (섹시맨스탠딩)",
+          "place": "레드루즈씨어터",
+          "date": "26.09.03 ~ 27.01.31",
+          "link": "https://nol.yanolja.com/ticket/products/26012683",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/26/26012683_p.gif",
+          "price": [
+            "로맨틱존 129,000원",
+            "히트존 119,000원",
+            "블랙존 99,000원"
+          ],
+          "duration": "80분",
+          "grade": "19세 이상 관람가능",
+          "address": "서울특별시 강남구 학동로2길 56(논현동) B2 레드루즈씨어터"
+        },
+        {
+          "title": "쇼뮤지컬 〈더 맨 얼라이브 : 초이스〉",
+          "place": "서울숲씨어터 1관",
+          "date": "25.11.05 ~ 27.01.31",
+          "link": "https://nol.yanolja.com/ticket/products/25014107",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/25/25014107_p.gif",
+          "price": [
+            "Special석 110,000원",
+            "Alive석 99,000원",
+            "Choice석 77,000원"
+          ],
+          "duration": "75분",
+          "grade": "만 19세 이상 관람가",
+          "address": ""
+        },
+        {
+          "title": "뮤지컬펍 스폿라이트",
+          "place": "뮤지컬펍 스폿라이트",
+          "date": "25.09.02 ~ 26.12.31",
+          "link": "https://nol.yanolja.com/ticket/products/25012647",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/25/25012647_p.gif",
+          "price": [
+            "입장권 20,000원"
+          ],
+          "duration": "80분",
+          "grade": "만 10세이상",
+          "address": "서울특별시 종로구 대명1길 7(명륜4가) 3층, 뮤지컬펍 스폿라이트"
+        },
+        {
+          "title": "페인터즈 - 서대문 전용관",
+          "place": "서대문 전용관(NH아트홀)",
+          "date": "25.04.10 ~ 27.02.28",
+          "link": "https://nol.yanolja.com/ticket/products/25005146",
+          "poster": "https://ticketimage.interpark.com/Play/image/large/25/25005146_p.gif",
+          "price": [
+            "VIP석 70,000원",
+            "R석 60,000원",
+            "S석 50,000원"
+          ],
+          "duration": "75분",
+          "grade": "전체관람가",
+          "address": ""
+        }
+      ]
+    },
+    "yes24": {
+      "collected_at": "2026-12-12T23:40:54.897416+09:00",
+      "rows": [
+        {
+          "title": "[서울(영등포)] 2027 라이브 가족뮤지컬 [아기돼지삼형제]",
+          "date": "2027.01.16 ~ 2027.01.17",
+          "place": "롯데백화점 영등포점 10F 문화홀",
+          "link": "https://ticket.yes24.com/Perf/61558",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261210/20261210-61558.jpg/dims/quality/70/",
+          "price": [
+            "전석 40,000원"
+          ],
+          "duration": "총 55분 (인터미션 없음)",
+          "grade": "24개월이상 유료관람",
+          "address": "서울 영등포구 경인로 지하 843 (영등포동, 영등포역지하도상가)"
+        },
+        {
+          "title": "뮤지컬 워더링하이츠(WUTHERING HEIGHTS) - 월드 프리미어",
+          "date": "2027.01.26 ~ 2027.02.28",
+          "place": "예술의전당 CJ 토월극장",
+          "link": "https://ticket.yes24.com/Perf/61544",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261210/20261210-61544.jpg/dims/quality/70/",
+          "price": [
+            "R석 150,000원",
+            "S석 110,000원",
+            "A석 70,000원"
+          ],
+          "duration": "170분 (인터미션 20분 포함)",
+          "grade": "중학생이상 관람가",
+          "address": "서울 서초구 서초동 700"
+        },
+        {
+          "title": "[서울(양천)] 2027 국내최초 버블아티스트 [버블J와 버블S의 빅버블쇼]",
+          "date": "2027.03.03 ~ 2027.03.28",
+          "place": "한국방송회관 2층 코바코홀",
+          "link": "https://ticket.yes24.com/Perf/61540",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261209/20261209-61540.jpg/dims/quality/70/",
+          "price": [
+            "1층석 40,000원"
+          ],
+          "duration": "총 55분",
+          "grade": "24개월이상 관람가",
+          "address": "서울 양천구 목동동로 233 (목동, 한국방송회관) 한국방송회관 2층 코바코홀"
+        },
+        {
+          "title": "[서울(영등포)] 2027 라이브 가족뮤지컬 [빨간모자]",
+          "date": "2027.01.09 ~ 2027.01.10",
+          "place": "롯데백화점 영등포점 10F 문화홀",
+          "link": "https://ticket.yes24.com/Perf/61535",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261209/20261209-61535.jpg/dims/quality/70/",
+          "price": [
+            "전석 40,000원"
+          ],
+          "duration": "총 55분 (인터미션 00분)",
+          "grade": "24개월이상 유료관람",
+          "address": "서울 영등포구 경인로 지하 843 (영등포동, 영등포역지하도상가)"
+        },
+        {
+          "title": "뮤지컬 [이상한 변호사 우영우]",
+          "date": "2027.01.17 ~ 2027.02.06",
+          "place": "티켓링크 1975 씨어터 (구 능동 어린이회관)",
+          "link": "https://ticket.yes24.com/Perf/61526",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261208/20261208-61526.jpg/dims/quality/70/",
+          "price": [
+            "VIP석 150,000원",
+            "R석 130,000원",
+            "S석 100,000원"
+          ],
+          "duration": "160분 (인터미션 20분 포함)",
+          "grade": "초등학생 이상 관람가 (2020년 포함 이전 출생자)",
+          "address": "서울 광진구 광나루로 441 (능동, 육영재단어린이회관) 티켓링크 1975 씨어터"
+        },
+        {
+          "title": "[비지정석] 프랑스 뮤지컬 [로미오와 줄리엣]",
+          "date": "2026.12.10 ~ 2027.01.31",
+          "place": "한전아트센터",
+          "link": "https://ticket.yes24.com/Perf/61520",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261030/20261030-60933.jpg/dims/quality/70/",
+          "price": [
+            "VIP석 110,000원",
+            "R석 80,000원",
+            "S석 50,000원",
+            "A석 40,000원"
+          ],
+          "duration": "총 150분 (인터미션 20분)",
+          "grade": "8세 이상(미취학아동관람불가)",
+          "address": "서초구 효령로72길 60"
+        },
+        {
+          "title": "뮤지컬 〈모차르트!〉",
+          "date": "2027.01.16 ~ 2027.03.14",
+          "place": "예술의전당 오페라극장",
+          "link": "https://ticket.yes24.com/Perf/61507",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261207/20261207-61507.jpg/dims/quality/70/",
+          "price": [
+            "OP석 180,000원",
+            "R석 180,000원",
+            "S석 150,000원",
+            "A석 120,000원",
+            "B석 90,000원"
+          ],
+          "duration": "170분 (인터미션 20분 포함)",
+          "grade": "초등학생이상 관람가",
+          "address": "서울 서초구 남부순환로 2406 (서초동, 예술의전당)"
+        },
+        {
+          "title": "뮤지컬 [쉐도우]",
+          "date": "2027.02.13 ~ 2027.05.02",
+          "place": "링크아트센터 페이코홀",
+          "link": "https://ticket.yes24.com/Perf/61461",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261209/20261209-61461.jpg/dims/quality/70/",
+          "price": [
+            "VIP석 88,000원",
+            "R석 66,000원"
+          ],
+          "duration": "110분 (인터미션 없음)",
+          "grade": "초등학생 이상 관람가 (미취학 입장불가) / 27년 기준 2020년생 포함 이전 출생자",
+          "address": "서울 종로구 대학로14길 29 (혜화동) 링크아트센터"
+        },
+        {
+          "title": "2026 뮤지컬 [미드나잇 : 액터뮤지션] - THE FINAL",
+          "date": "2027.01.05 ~ 2027.01.31",
+          "place": "NOL 유니플렉스 3관",
+          "link": "https://ticket.yes24.com/Perf/61407",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261130/20261130-61407.jpg/dims/quality/70/",
+          "price": [
+            "전석 70,000원"
+          ],
+          "duration": "총 100분 (인터미션 없음)",
+          "grade": "만 13세 이상",
+          "address": "서울 종로구 대학로12길 64 (동숭동) 1-94"
+        },
+        {
+          "title": "The Mission: K",
+          "date": "2027.01.13 ~ 2027.01.17",
+          "place": "세종문화회관 대극장",
+          "link": "https://ticket.yes24.com/Perf/61366",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261127/20261127-61366.jpg/dims/quality/70/",
+          "price": [
+            "VIP석 170,000원",
+            "R석 150,000원",
+            "S석 130,000원",
+            "A석 100,000원",
+            "B석 70,000원"
+          ],
+          "duration": "140분 (인터미션: 20분)",
+          "grade": "7세 이상 관람 가능 (2020년 포함 이전 출생자)",
+          "address": "서울 종로구 세종대로 175 (세종로, 세종문화회관) 대극장"
+        },
+        {
+          "title": "[비지정석] 2026 뮤지컬 [미드나잇 : 액터뮤지션] - THE FINAL",
+          "date": "2026.12.01 ~ 2027.01.31",
+          "place": "NOL 유니플렉스 3관",
+          "link": "https://ticket.yes24.com/Perf/61353",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261126/20261126-61353.jpg/dims/quality/70/",
+          "price": [
+            "전석 70,000원"
+          ],
+          "duration": "총 100분 (인터미션 없음)",
+          "grade": "만 13세 이상",
+          "address": "서울 종로구 대학로12길 64 (동숭동) 1-94"
+        },
+        {
+          "title": "뮤지컬 [비도크]",
+          "date": "2026.12.17 ~ 2026.12.27",
+          "place": "대학로 공간아울",
+          "link": "https://ticket.yes24.com/Perf/61318",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261124/20261124-61318.jpg/dims/quality/70/",
+          "price": [
+            "전석 60,000원"
+          ],
+          "duration": "총 90분 (인터미션 없음)",
+          "grade": "10세 이상 관람가(관람등급에 해당하는 초등학생 입장시 성인보호자 동반하에 관람가능)",
+          "address": "서울 종로구 대학로 120 (동숭동) 1-27"
+        },
+        {
+          "title": "뮤지컬 [산타와 빈양말]",
+          "date": "2026.12.18 ~ 2026.12.31",
+          "place": "나루아트센터 대공연장",
+          "link": "https://ticket.yes24.com/Perf/61291",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261123/20261123-61291.jpg/dims/quality/70/",
+          "price": [
+            "VIP석 77,000원",
+            "S석 55,000원"
+          ],
+          "duration": "총 70분",
+          "grade": "24개월 이상",
+          "address": "서울 광진구 능동로 76 (자양동, 광진문화예술회관 및 구의회청사)"
+        },
+        {
+          "title": "뮤지컬 [나르치스와 골드문트]",
+          "date": "2026.12.22 ~ 2027.03.14",
+          "place": "예스24스테이지 1관",
+          "link": "https://ticket.yes24.com/Perf/61212",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261117/20261117-61212.jpg/dims/quality/70/",
+          "price": [
+            "R석 70,000원",
+            "S석 50,000원",
+            "A석 40,000원"
+          ],
+          "duration": "약 100분",
+          "grade": "만 12세 이상",
+          "address": "서울 종로구 대학로12길 21 (동숭동) 예스24스테이지 1관"
+        },
+        {
+          "title": "창작뮤지컬 드리머스",
+          "date": "2026.12.30 ~ 2026.12.31",
+          "place": "세종문화회관 M씨어터",
+          "link": "https://ticket.yes24.com/Perf/61208",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261117/20261117-61208.jpg/dims/quality/70/",
+          "price": [
+            "전석 50,000원"
+          ],
+          "duration": "70분 (인터미션: 0분)",
+          "grade": "1세 이상 관람 가능 (2025년 포함 이전 출생자)",
+          "address": "서울 종로구 세종대로 지하 175 (세종로, 세종이야기)"
+        },
+        {
+          "title": "뮤지컬 [하트셉수트]",
+          "date": "2026.12.19 ~ 2027.03.21",
+          "place": "예스24아트원 2관",
+          "link": "https://ticket.yes24.com/Perf/61187",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261116/20261116-61187.jpg/dims/quality/70/",
+          "price": [
+            "R석 70,000원",
+            "S석 50,000원"
+          ],
+          "duration": "90분 (인터미션 없음)",
+          "grade": "14세 이상 관람가\t(2026년 공연 기준, 2013년생 포함 이전 출생자) (2027년 공연 기준, 2014년생 포함 이전",
+          "address": "서울 종로구 대학로12길 83 (동숭동, 대학로 아트원씨어터) 예스24아트원 2관"
+        },
+        {
+          "title": "용산문화재단 출범기념 뮤지컬 [크리스마스 캐롤]",
+          "date": "2026.12.12 ~ 2026.12.26",
+          "place": "용산아트홀 대극장 미르",
+          "link": "https://ticket.yes24.com/Perf/61106",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261112/20261112-61106.jpg/dims/quality/70/",
+          "price": [
+            "R석 70,000원",
+            "S석 50,000원",
+            "A석 20,000원"
+          ],
+          "duration": "140분, (인터미션 20분 포함)",
+          "grade": "7세 이상 관람가",
+          "address": "서울 용산구 녹사평대로 150 (이태원동, 용산구종합행정타운)"
+        },
+        {
+          "title": "뮤지컬 [샤이닝]",
+          "date": "2026.12.16 ~ 2027.03.07",
+          "place": "대학로 TOM 2관",
+          "link": "https://ticket.yes24.com/Perf/61103",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261111/20261111-61103.jpg/dims/quality/70/",
+          "price": [
+            "R석 66,000원",
+            "S석 44,000원"
+          ],
+          "duration": "90분",
+          "grade": "14세 이상 (중학생 이상 관람가) - 2026년 기준 2013년 포함 이전 출생자, 2027년 기준 2014년 포함 이전",
+          "address": "서울특별시 종로구 대학로8가길 85"
+        },
+        {
+          "title": "[서울(양천)] 2027 명작동화 가족뮤지컬[신데렐라]",
+          "date": "2027.02.03 ~ 2027.03.01",
+          "place": "한국방송회관 2층 코바코홀",
+          "link": "https://ticket.yes24.com/Perf/61067",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261110/20261110-61067.jpg/dims/quality/70/",
+          "price": [
+            "1층석 40,000원"
+          ],
+          "duration": "총 55분",
+          "grade": "24개월이상 관람가",
+          "address": "서울 양천구 목동동로 233 (목동, 한국방송회관) 한국방송회관 2층 코바코홀"
+        },
+        {
+          "title": "[대학로 서연아트홀] 가족뮤지컬 호두까기인형",
+          "date": "2026.12.01 ~ 2027.01.03",
+          "place": "대학로 서연아트홀",
+          "link": "https://ticket.yes24.com/Perf/61060",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261110/20261110-61060.jpg/dims/quality/70/",
+          "price": [
+            "전석 50,000원"
+          ],
+          "duration": "총 50분 (인터미션 없음)",
+          "grade": "24개월 이상",
+          "address": "서울 종로구 명륜2가  21-10"
+        },
+        {
+          "title": "뮤지컬 [사랑의 하츄핑: 고래보석의 전설]",
+          "date": "2027.01.09 ~ 2027.03.01",
+          "place": "올림픽공원 내 우리금융아트홀",
+          "link": "https://ticket.yes24.com/Perf/61055",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261110/20261110-61055.jpg/dims/quality/70/",
+          "price": [
+            "VIP석 80,000원",
+            "R석 70,000원",
+            "S석 50,000원"
+          ],
+          "duration": "70분 (인터미션없음)",
+          "grade": "24개월 이상 관람가 (12~24개월 이상 증빙서류 확인시 무료입장)",
+          "address": "서울 송파구 방이동 88"
+        },
+        {
+          "title": "[서울(양천)] 2026 명작동화 가족뮤지컬 [오즈의마법사]",
+          "date": "2026.12.30 ~ 2027.01.31",
+          "place": "한국방송회관 2층 코바코홀",
+          "link": "https://ticket.yes24.com/Perf/61040",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261106/20261106-61040.jpg/dims/quality/70/",
+          "price": [
+            "1층석 40,000원"
+          ],
+          "duration": "총 55분",
+          "grade": "24개월이상 관람가",
+          "address": "서울 양천구 목동동로 233 (목동, 한국방송회관) 한국방송회관 2층 코바코홀"
+        },
+        {
+          "title": "뮤지컬 [해밀턴] 내한공연 - 서울 (Musical HAMILTON)",
+          "date": "2027.01.21 ~ 2027.03.30",
+          "place": "세종문화회관 대극장",
+          "link": "https://ticket.yes24.com/Perf/61037",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261106/20261106-61037.jpg/dims/quality/70/",
+          "price": [
+            "VIP석 220,000원",
+            "R석 180,000원",
+            "S석 140,000원",
+            "A석 100,000원",
+            "B석 70,000원"
+          ],
+          "duration": "170분(인터미션 포함)",
+          "grade": "중학생 이상 관람가(2027년 기준, 2014년 포함 이전 출생자)",
+          "address": "서울 종로구 세종대로 175 (세종로, 세종문화회관) 대극장"
+        },
+        {
+          "title": "뮤지컬 [얼음나무 숲]",
+          "date": "2026.12.23 ~ 2027.03.14",
+          "place": "동덕여자대학교 공연예술센터 코튼홀",
+          "link": "https://ticket.yes24.com/Perf/61028",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261105/20261105-61028.jpg/dims/quality/70/",
+          "price": [
+            "R석 77,000원",
+            "S석 55,000원"
+          ],
+          "duration": "110분",
+          "grade": "중학생 이상 관람가",
+          "address": "서울 종로구 동숭길 126 (동숭동, 동덕여대 공연예술 연구소)"
+        },
+        {
+          "title": "[서울(영등포)] 2026 크리스마스특집 가족뮤지컬 [산타클로스와 브레멘 음악대]",
+          "date": "2026.12.20 ~ 2026.12.20",
+          "place": "롯데백화점 영등포점 10F 문화홀",
+          "link": "https://ticket.yes24.com/Perf/61023",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261105/20261105-61023.jpg/dims/quality/70/",
+          "price": [
+            "전석 40,000원"
+          ],
+          "duration": "총 60분 (인터미션 00분)",
+          "grade": "24개월이상 유료관람",
+          "address": "서울 영등포구 경인로 지하 843 (영등포동, 영등포역지하도상가)"
+        },
+        {
+          "title": "다예쁜，다예뿐! - 뮤지컬배우 정다예 10주년 콘서트",
+          "date": "2026.12.19 ~ 2026.12.19",
+          "place": "대학로 브이씨어터",
+          "link": "https://ticket.yes24.com/Perf/61010",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261106/20261106-61010.jpg/dims/quality/70/",
+          "price": [
+            "전석 55,000원"
+          ],
+          "duration": "총 100분 (인터미션 없음)",
+          "grade": "7세 이상 ※ 2019.12.31. 이전 출생자",
+          "address": "서울 종로구 혜화로 18 (혜화동, 선빌딩) 대학로 브이씨어터"
+        },
+        {
+          "title": "2027 놀부전",
+          "date": "2027.01.01 ~ 2027.01.31",
+          "place": "경복궁아트홀",
+          "link": "https://ticket.yes24.com/Perf/60987",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261103/20261103-60987.jpg/dims/quality/70/",
+          "price": [
+            "전석 30,000원"
+          ],
+          "duration": "총 70분 (인터미션 없음)",
+          "grade": "36개월 이상",
+          "address": "서울 종로구 효자동  70-1"
+        },
+        {
+          "title": "뮤지컬 [풍월주]",
+          "date": "2026.12.09 ~ 2027.03.01",
+          "place": "플러스씨어터",
+          "link": "https://ticket.yes24.com/Perf/60967",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261104/20261104-60967.jpg/dims/quality/70/",
+          "price": [
+            "R석 70,000원",
+            "S석 55,000원",
+            "시야제한석 20,000원"
+          ],
+          "duration": "110분",
+          "grade": "14세 이상 관람가 (2026년 기준 2013년 포함 이전 출생자 관람 가능)",
+          "address": "서울 종로구 대학로12길 73 (동숭동, 낙산재)"
+        },
+        {
+          "title": "뮤지컬 [아가사 AGATHA]",
+          "date": "2026.12.09 ~ 2027.02.28",
+          "place": "NOL 서경스퀘어 스콘1관",
+          "link": "https://ticket.yes24.com/Perf/60940",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261102/20261102-60940.jpg/dims/quality/70/",
+          "price": [
+            "R석 80,000원",
+            "S석 60,000원"
+          ],
+          "duration": "약135분 (인터미션 15분)",
+          "grade": "12세 이상 관람가",
+          "address": "서울 종로구 동숭길 148 (혜화동) 서경대학교 공연예술센터 스콘1관"
+        },
+        {
+          "title": "프랑스 뮤지컬 [로미오와 줄리엣]",
+          "date": "2026.12.01 ~ 2027.01.31",
+          "place": "한전아트센터",
+          "link": "https://ticket.yes24.com/Perf/60933",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261030/20261030-60933.jpg/dims/quality/70/",
+          "price": [
+            "VIP석 165,000원",
+            "R석 143,000원",
+            "S석 110,000원",
+            "A석 88,000원"
+          ],
+          "duration": "총 150분 (인터미션 20분)",
+          "grade": "8세 이상(미취학아동관람불가)",
+          "address": "서초구 효령로72길 60"
+        },
+        {
+          "title": "2026 빨간모자와 크리스마스",
+          "date": "2026.12.02 ~ 2026.12.27",
+          "place": "경복궁아트홀",
+          "link": "https://ticket.yes24.com/Perf/60917",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261029/20261029-60917.jpg/dims/quality/70/",
+          "price": [
+            "전석 30,000원"
+          ],
+          "duration": "총 60분 (인터미션 없음)",
+          "grade": "36개월 이상",
+          "address": "서울 종로구 효자동  70-1"
+        },
+        {
+          "title": "뮤지컬 [피장파장의 오류]",
+          "date": "2026.12.08 ~ 2027.02.28",
+          "place": "브릭스씨어터",
+          "link": "https://ticket.yes24.com/Perf/60863",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261030/20261030-60863.jpg/dims/quality/70/",
+          "price": [
+            "전석 66,000원"
+          ],
+          "duration": "90분",
+          "grade": "14세 이상",
+          "address": "서울 종로구 대학로8길 25 (동숭동)"
+        },
+        {
+          "title": "뮤지컬 [윌리엄과 윌리엄의 윌리엄들]",
+          "date": "2026.12.08 ~ 2027.02.28",
+          "place": "대학로 TOM 1관",
+          "link": "https://ticket.yes24.com/Perf/60836",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261028/20261028-60836.jpg/dims/quality/70/",
+          "price": [
+            "R석 70,000원",
+            "S석 50,000원"
+          ],
+          "duration": "총 100분 (인터미션 없음)",
+          "grade": "10세 이상",
+          "address": "서울 종로구 대학로8가길 85 (동숭동, 대학로문화공간) 대학로 TOM 1관"
+        },
+        {
+          "title": "뮤지컬 [인간실격 : 사양 편]",
+          "date": "2026.12.11 ~ 2027.03.07",
+          "place": "예스24스테이지 3관",
+          "link": "https://ticket.yes24.com/Perf/60772",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261022/20261022-60772.jpg/dims/quality/70/",
+          "price": [
+            "R석 66,000원"
+          ],
+          "duration": "100분(인터미션 없음)",
+          "grade": "15세이상 관람가",
+          "address": "서울 종로구 대학로12길 21 (동숭동) 예스24스테이지 3관"
+        },
+        {
+          "title": "뮤지컬 [앨런튜링]",
+          "date": "2026.12.16 ~ 2027.03.14",
+          "place": "예스24아트원 1관",
+          "link": "https://ticket.yes24.com/Perf/60658",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261019/20261019-60658.jpg/dims/quality/70/",
+          "price": [
+            "R석 77,000원",
+            "S석 55,000원"
+          ],
+          "duration": "100분(인터미션 없음)",
+          "grade": "12세 이상(미취학아동 불가)",
+          "address": "서울 종로구 대학로12길 83 (동숭동, 대학로 아트원씨어터) 예스24아트원 1관"
+        },
+        {
+          "title": "뮤지컬 [오페라의 유령] 40주년 스페셜 시즌 (Phantom of The Opera)",
+          "date": "2026.12.18 ~ 2027.02.28",
+          "place": "블루스퀘어 우리은행홀",
+          "link": "https://ticket.yes24.com/Perf/60521",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261007/20261007-60521.jpg/dims/quality/70/",
+          "price": [
+            "VIP석 190,000원",
+            "R석 160,000원",
+            "S석 130,000원",
+            "A석 90,000원"
+          ],
+          "duration": "150분(인터미션 포함)",
+          "grade": "초등학생 이상 관람가(2019년 포함 이전 출생자)",
+          "address": "서울 용산구 이태원로 294 (한남동, 블루스퀘어) 우리은행홀"
+        },
+        {
+          "title": "식스 더 뮤지컬(SIX THE MUSICAL)",
+          "date": "2026.12.15 ~ 2027.03.01",
+          "place": "홍익대 대학로 아트센터 대극장",
+          "link": "https://ticket.yes24.com/Perf/60484",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261002/20261002-60484_2.jpg/dims/quality/70/",
+          "price": [
+            "OP석 120,000원",
+            "VIP석 120,000원",
+            "R석 90,000원",
+            "S석 60,000원"
+          ],
+          "duration": "총 80분 (인터미션 없음)",
+          "grade": "14세 이상",
+          "address": "서울 종로구 대학로 57 (연건동, 홍익대학교대학로캠퍼스) 128-8"
+        },
+        {
+          "title": "[서울] 2026 크리스마스 뮤지컬 [산타와 루돌프]",
+          "date": "2026.12.25 ~ 2026.12.27",
+          "place": "예림당아트홀",
+          "link": "https://ticket.yes24.com/Perf/60472",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261001/20261001-60472.jpg/dims/quality/70/",
+          "price": [
+            "1층 R석 40,000원",
+            "2층 S석 30,000원"
+          ],
+          "duration": "총 60분 (인터미션 없음)",
+          "grade": "24개월이상 관람가",
+          "address": "서울 강남구 언주로 337 (역삼동, 동영문화센터) 예림당아트홀"
+        },
+        {
+          "title": "뮤지컬 [바울]",
+          "date": "2026.11.19 ~ 2027.01.30",
+          "place": "명륜아트홀",
+          "link": "https://ticket.yes24.com/Perf/60397",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260928/20260928-60397.jpg/dims/quality/70/",
+          "price": [
+            "전석 60,000원"
+          ],
+          "duration": "",
+          "grade": "10세 이상",
+          "address": "서울 종로구 성균관로 48-2 (명륜1가, 소석빌딩) 명륜아트홀"
+        },
+        {
+          "title": "뮤지컬 [마하고니]",
+          "date": "2026.11.03 ~ 2027.01.24",
+          "place": "링크아트센터 페이코홀",
+          "link": "https://ticket.yes24.com/Perf/60316",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260921/20260921-60316.jpg/dims/quality/70/",
+          "price": [
+            "R석 77,000원",
+            "S석 66,000원",
+            "A석 55,000원"
+          ],
+          "duration": "총 110분 (인터미션 없음)",
+          "grade": "중학생 이상",
+          "address": "서울 종로구 대학로14길 29 (혜화동) 링크아트센터"
+        },
+        {
+          "title": "[서울(성동)] 2026 크리스마스 뮤지컬 [루돌프의 크리스마스선물]",
+          "date": "2026.12.19 ~ 2026.12.20",
+          "place": "성수아트홀",
+          "link": "https://ticket.yes24.com/Perf/60304",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260922/20260922-60304.jpg/dims/quality/70/",
+          "price": [
+            "1층 45,000원",
+            "2층 35,000원"
+          ],
+          "duration": "총 55분 (인터미션 없음)",
+          "grade": "24개월이상 관람가",
+          "address": "서울 성동구 뚝섬로1길 43 (성수동1가, 성수문화복지회관)"
+        },
+        {
+          "title": "케이팝 뮤지컬 [조선 마법사관 진준]",
+          "date": "2026.11.07 ~ 2026.12.31",
+          "place": "국립중앙박물관 극장 용",
+          "link": "https://ticket.yes24.com/Perf/60148",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260914/20260914-60148.jpg/dims/quality/70/",
+          "price": [
+            "VIP석 77,000원",
+            "R석 66,000원",
+            "S석 44,000원",
+            "A석 33,000원"
+          ],
+          "duration": "75분 (인터미션 없음)",
+          "grade": "36개월 이상",
+          "address": "서울 용산구 서빙고로 137 (용산동6가, 국립중앙박물관)"
+        },
+        {
+          "title": "[서울(양천)] 2026 크리스마스 가족뮤지컬 [산타와루돌프]",
+          "date": "2026.12.02 ~ 2026.12.27",
+          "place": "한국방송회관 2층 코바코홀",
+          "link": "https://ticket.yes24.com/Perf/60132",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260911/20260911-60132.jpg/dims/quality/70/",
+          "price": [
+            "전석 40,000원",
+            "2층 시야방해석 16,000원"
+          ],
+          "duration": "총 60분 (인터미션 없음)",
+          "grade": "24개월이상 관람가",
+          "address": "서울 양천구 목동동로 233 (목동, 한국방송회관) 한국방송회관 2층 코바코홀"
+        },
+        {
+          "title": "뮤지컬 [두 도시 이야기]",
+          "date": "2026.11.11 ~ 2027.02.08",
+          "place": "광림아트센터 BBCH홀",
+          "link": "https://ticket.yes24.com/Perf/60128",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202609/20260916/20260916-60128.jpg/dims/quality/70/",
+          "price": [
+            "VIP석 160,000원",
+            "R석 140,000원",
+            "S석 110,000원",
+            "A석 80,000원"
+          ],
+          "duration": "2시간 50분 (인터미션 20분)",
+          "grade": "8세 이상 관람가 (2026년 기준 2019년 포함 이전 출생자)",
+          "address": "서울 강남구 논현로163길 33 (신사동, 교회)"
+        },
+        {
+          "title": "2026 쥬크박스 뮤지컬 [쇼 머스트 고 온 in 대학로]",
+          "date": "2026.11.06 ~ 2027.01.17",
+          "place": "한성아트홀 2관",
+          "link": "https://ticket.yes24.com/Perf/60112",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261201/20261201-60112.jpg/dims/quality/70/",
+          "price": [
+            "전석 66,000원"
+          ],
+          "duration": "109분 (인터미션X)",
+          "grade": "미취학아동입장불가",
+          "address": "서울 종로구 창경궁로 254 (명륜2가, 동원빌딩)"
+        },
+        {
+          "title": "뮤지컬 [렛미플라이]",
+          "date": "2026.10.06 ~ 2027.01.03",
+          "place": "두산아트센터 연강홀",
+          "link": "https://ticket.yes24.com/Perf/59852",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261116/20261116-59852.jpg/dims/quality/70/",
+          "price": [
+            "R석 88,000원",
+            "S석 66,000원"
+          ],
+          "duration": "120분(인터미션 없음)",
+          "grade": "8세 이상(초등학생 이상) 관람가",
+          "address": "서울 종로구 연지동 270"
+        },
+        {
+          "title": "뮤지컬 [바람으로의 여행]",
+          "date": "2026.11.06 ~ 2027.01.10",
+          "place": "대학로 스튜디오블루",
+          "link": "https://ticket.yes24.com/Perf/59734",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202608/20260813/20260813-59734.jpg/dims/quality/70/",
+          "price": [
+            "전석 50,000원"
+          ],
+          "duration": "총 125분 (인터미션 없음)",
+          "grade": "만 7세 이상",
+          "address": "서울 종로구 대학로8가길 80 (동숭동) 스튜디오블루"
+        },
+        {
+          "title": "뮤지컬 [엠. 버터플라이]",
+          "date": "2026.09.22 ~ 2026.12.13",
+          "place": "예스24스테이지 1관",
+          "link": "https://ticket.yes24.com/Perf/59565",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202608/20260804/20260804-59565.jpg/dims/quality/70/",
+          "price": [
+            "R석 75,000원",
+            "S석 55,000원",
+            "A석 40,000원"
+          ],
+          "duration": "약 110분(인터미션 없음)",
+          "grade": "17세 이상",
+          "address": "서울 종로구 대학로12길 21 (동숭동) 예스24스테이지 1관"
+        },
+        {
+          "title": "뮤지컬 [겨울왕국] 한국 초연 (FROZEN The Musical)",
+          "date": "2026.08.13 ~ 2027.03.01",
+          "place": "샤롯데씨어터",
+          "link": "https://ticket.yes24.com/Perf/58563",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261208/20261208-58563.jpg/dims/quality/70/",
+          "price": [
+            "VIP석 190,000원",
+            "R석 160,000원",
+            "S석 130,000원",
+            "A석 90,000원"
+          ],
+          "duration": "135분 (인터미션 포함)",
+          "grade": "미취학아동입장불가",
+          "address": "서울 송파구 올림픽로 240 (잠실동)"
+        },
+        {
+          "title": "[비지정석] 2026 뮤지컬 [김종욱 찾기]",
+          "date": "2026.03.07 ~ 2026.12.31",
+          "place": "대학로 틴틴홀",
+          "link": "https://ticket.yes24.com/Perf/57443",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202603/20260305/20260305-57443.jpg/dims/quality/70/",
+          "price": [
+            "전석 50,000원"
+          ],
+          "duration": "총 100분 (인터미션 없음)",
+          "grade": "8세 이상",
+          "address": "서울 종로구 동숭동  1-97"
+        },
+        {
+          "title": "뮤지컬 〈크리스마스 캐럴〉",
+          "date": "2026.12.02 ~ 2026.12.27",
+          "place": "세종문화회관 M씨어터",
+          "link": "https://ticket.yes24.com/Perf/56551",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261105/20261105-56551.jpg/dims/quality/70/",
+          "price": [
+            "R석 80,000원",
+            "S석 60,000원"
+          ],
+          "duration": "100분",
+          "grade": "5세 이상 관람 가능(2021년 포함 이전 출생자)",
+          "address": "서울 종로구 세종대로 지하 175 (세종로, 세종이야기)"
+        },
+        {
+          "title": "뮤지컬펍 스폿라이트",
+          "date": "2025.08.28 ~ 2026.12.31",
+          "place": "스폿라이트",
+          "link": "https://ticket.yes24.com/Perf/55092",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202601/20260131/20260131-55092.jpg/dims/quality/70/",
+          "price": [
+            "입장권＋웰컴드링크 20,000원"
+          ],
+          "duration": "총 80분 (인터미션 없음)",
+          "grade": "-",
+          "address": "서울 종로구 대명1길 7 (명륜4가, 옥산) 스폿라이트"
+        },
+        {
+          "title": "뮤지컬 써니텐",
+          "date": "2025.03.01 ~ 2027.01.10",
+          "place": "대학로 JTN아트홀 1관",
+          "link": "https://ticket.yes24.com/Perf/52880",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202601/20260113/20260113-52880.jpg/dims/quality/70/",
+          "price": [
+            "전석 66,000원"
+          ],
+          "duration": "총 100분(인터미션 없음)",
+          "grade": "10세 이상",
+          "address": "서울특별시 종로구 이화장길 26"
+        },
+        {
+          "title": "[대학로 라온씨어터] 아기돼지삼형제（늑대숲 또옹돼지원정대）",
+          "date": "2024.07.20 ~ 2027.01.31",
+          "place": "대학로 라온씨어터",
+          "link": "https://ticket.yes24.com/Perf/50300",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261112/20261112-50300.jpg/dims/quality/70/",
+          "price": [
+            "전석 50,000원"
+          ],
+          "duration": "총 60분",
+          "grade": "24개월 이상",
+          "address": "서울 종로구 대학로10길 12 (동숭동) 3층 라온씨어터"
+        },
+        {
+          "title": "페인터즈-광화문전용관",
+          "date": "2024.03.25 ~ 2027.02.28",
+          "place": "광화문 전용관(경향아트힐)",
+          "link": "https://ticket.yes24.com/Perf/49034",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261209/20261209-49034.jpg/dims/quality/70/",
+          "price": [
+            "VIP석 70,000원",
+            "R석 60,000원",
+            "S석 50,000원"
+          ],
+          "duration": "총 75분 (인터미션 없음)",
+          "grade": "전체관람가능",
+          "address": "서울 중구 정동길 3 (정동, 경향신문사) 경향아트힐 1층"
+        },
+        {
+          "title": "어린이 참여 소통 뮤지컬 〈피노키오야 노올자~!〉",
+          "date": "2024.03.23 ~ 2027.01.31",
+          "place": "대학로 서연아트홀",
+          "link": "https://ticket.yes24.com/Perf/48899",
+          "poster": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261120/20261120-48899.jpg/dims/quality/70/",
+          "price": [
+            "전석 50,000원"
+          ],
+          "duration": "총 60분",
+          "grade": "24개월 이상",
+          "address": "서울 종로구 명륜2가  21-10"
+        }
+      ]
+    }
+  }
+}
